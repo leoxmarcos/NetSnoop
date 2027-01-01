@@ -1,0 +1,29 @@
+{
+  "name": "netsnoop-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for netsnoop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "axios": "^1.19.0",
+    "bcrypt": "^6.0.0",
+    "bullmq": "^6.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "ioredis": "^6.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "local-devices": "^4.0.0",
+    "multicast-dns": "^7.2.5",
+    "node-nmap": "^4.0.0",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "prisma": "^5.22.0"
+  }
+}
